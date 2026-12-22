@@ -1,0 +1,76 @@
+{
+ "id": "./",
+ "name": "Gate 75",
+ "short_name": "Gate 75",
+ "description": "A 75-day quest for body and mind.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#212b80",
+ "theme_color": "#1f2a7a",
+ "categories": [
+  "health",
+  "fitness",
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Track a run",
+   "short_name": "Track a run",
+   "description": "Time, distance and pace",
+   "url": "./?go=run",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Quick log",
+   "short_name": "Quick log",
+   "description": "Water, reps and weight",
+   "url": "./?go=log",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Log food",
+   "short_name": "Log food",
+   "description": "Open the food diary",
+   "url": "./?go=food",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
